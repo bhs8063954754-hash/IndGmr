@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Runner - All Languages</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ace.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💻 Code Runner</h1>
+            <p>Execute Python, JavaScript, C++, Java, Go, Rust & More</p>
+        </header>
+
+        <div class="main">
+            <div class="editor-section">
+                <div class="controls">
+                    <select id="language" onchange="changeLanguage()">
+                        <option value="python">🐍 Python</option>
+                        <option value="javascript">📜 JavaScript</option>
+                        <option value="cpp">⚙️ C++</option>
+                        <option value="java">☕ Java</option>
+                        <option value="c">C</option>
+                        <option value="go">🐹 Go</option>
+                        <option value="rust">🦀 Rust</option>
+                        <option value="php">🐘 PHP</option>
+                        <option value="ruby">💎 Ruby</option>
+                        <option value="bash">🐚 Bash</option>
+                    </select>
+                    
+                    <button class="run-btn" onclick="runCode()">▶ Run Code</button>
+                    <button class="clear-btn" onclick="clearCode()">🗑️ Clear</button>
+                </div>
+
+                <div id="editor"></div>
+            </div>
+
+            <div class="output-section">
+                <h3>📤 Output</h3>
+                <div id="output" class="output"></div>
+                <div id="loading" class="loading" style="display:none;">⏳ Running...</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
